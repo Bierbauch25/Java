@@ -6,7 +6,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.databinding.DataBindingUtil
-import com.example.interactiveapp.databinding.ActivityMainBinding
+import androidx.navigation.findNavController
 import com.example.interactiveapp.databinding.FragmentTitleBinding
 
 class TitleFragment : Fragment() {
@@ -18,12 +18,16 @@ class TitleFragment : Fragment() {
         savedInstanceState: Bundle?
     ): View? {
         binding = FragmentTitleBinding.inflate(inflater, container, false)
+
+        binding.playButton.setOnClickListener { view: View ->
+            view.findNavController().navigate(R.id.action_titleFragment_to_blankFragment222)
+        }
+
         return binding.root
     }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        binding.irgendwas.text = "hi"
-
+        binding.irgendwas.text = "Free Candy if clicked"
     }
 }

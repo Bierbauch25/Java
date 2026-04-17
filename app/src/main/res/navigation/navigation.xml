@@ -1,6 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/navigation">
-
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/titleFragment">
+    <fragment
+        android:id="@+id/titleFragment"
+        android:name="com.example.interactiveapp.TitleFragment"
+        android:label="fragment_title"
+        tools:layout="@layout/fragment_title" >
+        <action
+            android:id="@+id/action_titleFragment_to_blankFragment222"
+            app:destination="@id/blankFragment222" />
+    </fragment>
+    <fragment
+        android:id="@+id/blankFragment222"
+        android:name="com.example.interactiveapp.BlankFragment222"
+        android:label="fragment_blank222"
+        tools:layout="@layout/fragment_blank222" >
+        <action
+            android:id="@+id/action_blankFragment222_to_titleFragment"
+            app:destination="@id/titleFragment" />
+        <action
+            android:id="@+id/action_blankFragment222_to_gameFragment"
+            app:destination="@id/gameFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/gameFragment"
+        android:name="com.example.interactiveapp.GameFragment"
+        android:label="fragment_game"
+        tools:layout="@layout/fragment_game" />
+    <fragment
+        android:id="@+id/wronganswer"
+        android:name="com.example.interactiveapp.Wronganswer"
+        android:label="fragment_wronganswer"
+        tools:layout="@layout/fragment_wronganswer" />
+    <fragment
+        android:id="@+id/rightAnswer"
+        android:name="com.example.interactiveapp.RightAnswer"
+        android:label="fragment_right_answer"
+        tools:layout="@layout/fragment_right_answer" />
 </navigation>
