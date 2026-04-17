@@ -1,0 +1,71 @@
+body {
+    background-image: url("Download.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: rgb(255, 183, 0);
+    text-align: center;
+}
+
+p {
+   color:  rgb(25, 255, 113);
+   text-orientation: sideways-right;
+   
+}
+
+p.two {
+   border-color: rgb(255, 0, 242 )   /*Oben Rechts Unten Links*/
+                 rgb(28, 28, 179) 
+                ;
+   border-top-style: dotted;
+   border-right-style: solid;
+   border-bottom-style: dotted;
+   border-left-style: solid;
+   border-width: 10px;
+   border-radius: 5px;
+}
+
+p {
+  margin-top: 100px;
+  margin-bottom: 100px;
+  margin-right: 150px;
+  margin-left: 80px;
+}
+
+i {
+   width: 70px;
+   height: 70px;
+   font-size: 70px;
+    vertical-align: middle;
+}       
+
+.material-icons.xxl {
+    font-size: 99px;
+}
+
+
+a:link {
+    color: rgb(63, 139, 219); 
+    text-decoration: none; 
+}
+
+a:visited {
+    color: rgb(108, 117, 125); 
+}
+
+a:hover {
+    color: rgb(0, 86, 179);
+    text-decoration: underline; 
+}
+
+a:active {
+    color: rgb(255, 0, 0); 
+}
+
+div.a {
+  text-decoration-line: overline;
+}

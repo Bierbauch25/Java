@@ -1,0 +1,8 @@
+Operator,Typisches Beispiel,Erklärung
+==,if   ("Gleich. Prüft, ob zwei Werte (bei einfachen Datentypen wie int, boolean, char) exakt identisch sind. Achtung: Für Texte (String) nutzt man dies besser nicht (siehe unten)."
+!=,if   (x != 5),"Ungleich. Ergibt true (wahr), wenn die beiden Werte nicht übereinstimmen."
+<,if    (x < 5),"Kleiner als. Wahr, wenn der linke Wert kleiner als der rechte ist."
+>,if    (x > 5),"Größer als. Wahr, wenn der linke Wert größer als der rechte ist."
+<=,if   (x <= 5),"Kleiner oder gleich. Wahr, wenn der linke Wert kleiner oder exakt genauso groß wie der rechte ist."
+>=,if   (x >= 5),"Größer oder gleich. Wahr, wenn der linke Wert größer oder exakt genauso groß wie der rechte ist."
+.equals(),"if (name.equals(""Bob""))","Inhaltsgleichheit bei Objekten/Texten. Dies ist extrem wichtig in Java: Texte (String) vergleicht man immer mit .equals(), nicht mit ==! (== würde prüfen, ob es sich um exakt dasselbe Objekt im Speicher handelt, nicht ob der Text darin gleich ist)."

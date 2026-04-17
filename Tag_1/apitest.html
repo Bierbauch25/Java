@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>API Test</title>
+
+    <style>
+        .bild-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        @keyframes wackel-effekt {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            25% {
+                transform: translate(-3px, 1px) rotate(-3deg);
+            }
+
+            50% {
+                transform: translate(20px, -1px) rotate(3deg);
+            }
+
+            75% {
+                transform: translate(-20px, 1px) rotate(-6deg);
+            }
+
+            100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+        }
+
+        img:active {
+            animation: wackel-effekt 0.3s ease-in-out;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>ChuckNoris Sprüche</h1>
+
+    <div class="bild-container">
+        <img src="ChuckNoris.jpg" id="chuck-bild" alt="Chuck Norris" height="500" width="300">
+    </div>
+
+    <div id="mein-platzhalter">Hier laden gleich die Daten rein...</div>
+
+    <ul id="benutzer-liste"></ul>
+
+    <script type="module">
+        import { getBenutzer } from './api.js';
+
+        console.log("Das Modul wurde erfolgreich geladen!");
+
+        const zielElement = document.getElementById("mein-platzhalter");
+
+        getBenutzer().then(data => {
+
+            zielElement.innerHTML = data.value;
+        }).catch(error => {
+            console.error("Fehler beim Laden der API:", error);
+        });
+    </script>
+</body>
+
+</html>
