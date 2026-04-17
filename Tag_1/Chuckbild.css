@@ -1,0 +1,15 @@
+@keyframes wackel-effekt {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(-3px, 1px) rotate(-3deg); }
+  50% { transform: translate(3px, -1px) rotate(3deg); }
+  75% { transform: translate(-3px, 1px) rotate(-3deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+.wackeln-aktiv {
+  animation: wackel-effekt 0.3s ease-in-out;
+}
+
+img:active {
+  animation: wackel-effekt 0.3s ease-in-out;
+}
