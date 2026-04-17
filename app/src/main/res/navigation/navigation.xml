@@ -29,7 +29,14 @@
         android:id="@+id/gameFragment"
         android:name="com.example.interactiveapp.GameFragment"
         android:label="fragment_game"
-        tools:layout="@layout/fragment_game" />
+        tools:layout="@layout/fragment_game" >
+        <action
+            android:id="@+id/action_gameFragment_to_rightAnswer"
+            app:destination="@id/rightAnswer" />
+        <action
+            android:id="@+id/action_gameFragment_to_wronganswer"
+            app:destination="@id/wronganswer" />
+    </fragment>
     <fragment
         android:id="@+id/wronganswer"
         android:name="com.example.interactiveapp.Wronganswer"
